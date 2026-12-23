@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Management Dashboard</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon.png" />
+    <link rel="icon" type="apple-touch-icon" href="images/apple-touch-icon.png" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div>
+                <div class="brand-header">
+                    <div class="brand-left">
+                        <div class="brand-logo">
+                            <img src="logo.JPG" alt="logo">
+                        </div>
+                        <div class="brand-title">
+                            <h1>Shadcnblocks Admin Kit</h1>
+                            <p>Nextjs + Shadcn/ui</p>
+                        </div>
+                    </div>
+                    <i data-lucide="chevrons-up-down" class="icon-sm-muted"></i>
+                </div>
+
+                <div class="sidebar-section">
+                    <div class="sidebar-label">Ecommerce</div>
+                    <a class="nav-item" href="#">
+                        <div class="nav-item-left"><i data-lucide="layout-grid"></i>Dashboard</div>
+                        <i data-lucide="chevron-right" class="nav-chevron"></i>
+                    </a>
+                    <a class="nav-item" href="#">
+                        <div class="nav-item-left"><i data-lucide="box"></i>Products</div>
+                        <i data-lucide="chevron-right" class="nav-chevron"></i>
+                    </a>
+                    <a class="nav-item" href="#">
+                        <div class="nav-item-left"><i data-lucide="shopping-cart"></i>Orders</div>
+                        <i data-lucide="chevron-right" class="nav-chevron"></i>
+                    </a>
+                    <a class="nav-item" href="#">
+                        <div class="nav-item-left"><i data-lucide="users"></i>Customers</div>
+                        <i data-lucide="chevron-right" class="nav-chevron"></i>
+                    </a>
+                    <a class="nav-item" href="#">
+                        <div class="nav-item-left"><i data-lucide="truck"></i>Shipments</div>
+                        <i data-lucide="chevron-right" class="nav-chevron"></i>
+                    </a>
+                </div>
+
+                <div class="sidebar-section">
+                    <div class="sidebar-label">Project Management</div>
+                    <a class="nav-item active-parent" href="#">
+                        <div class="nav-item-left"><i data-lucide="layout-grid"></i>Dashboard</div>
+                        <i data-lucide="chevron-down" class="nav-chevron"></i>
+                    </a>
+                    <div class="submenu">
+                        <a class="submenu-item" href="#">Dashboard 1</a>
+                        <a class="submenu-item active" href="#">Dashboard 2</a>
+                        <a class="submenu-item" href="#">Dashboard 3</a>
+                        <a class="submenu-item" href="#">Dashboard 4</a>
+                    </div>
+                    <a class="nav-item" href="#">
+                        <div class="nav-item-left"><i data-lucide="folder-kanban"></i>Projects</div>
+                        <i data-lucide="chevron-right" class="nav-chevron"></i>
+                    </a>
+                    <a class="nav-item" href="#">
+                        <div class="nav-item-left"><i data-lucide="users-round"></i>Teams</div>
+                        <i data-lucide="chevron-right" class="nav-chevron"></i>
+                    </a>
+                    <a class="nav-item" href="#">
+                        <div class="nav-item-left"><i data-lucide="User"></i>Members</div>
+                        <i data-lucide="chevron-right" class="nav-chevron"></i>
+                    </a>
+                    <a class="nav-item" href="#">
+                        <div class="nav-item-left"><i data-lucide="file-text"></i>Issues</div>
+                        <i data-lucide="chevron-right" class="nav-chevron"></i>
+                    </a>
+                    <a class="nav-item" href="#">
+                        <div class="nav-item-left"><i data-lucide="inbox"></i>Inbox</div>
+                        <i data-lucide="chevron-right" class="nav-chevron"></i>
+                    </a>
+                </div>
+                
+                <div class="sidebar-section">
+                    <div class="sidebar-label">Payment Processor</div>
+                    <a class="nav-item" href="#">
+                        <div class="nav-item-left"><i data-lucide="layout-grid"></i>Dashboard</div>
+                        <i data-lucide="chevron-right" class="nav-chevron"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="user-profile">
+                <div class="user-left">
+                    <img class="user-avatar" src="images/user-avatar.jpeg" alt="ausrobdev">
+                    <div class="user-info">
+                        <div class="name">ausrobdev</div>
+                        <div class="email">rob@shadcnblocks.com</div>
+                    </div>
+                </div>
+                <i data-lucide="chevrons-up-down" class="icon-sm-muted"></i>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <div class="topbar-left">
+                    <i data-lucide="panel-left"></i>
+                    <span class="topbar-divider"></span>
+                    <span>Project Management</span>
+                </div>
+                <div class="topbar-right">
+                    <div class="cmd-search">
+                        <i data-lucide="search" class="icon-13"></i>
+                        <kbd>⌘ K</kbd>
+                    </div>
+                    <button class="btn-icon" aria-label="notifications">
+                        <i data-lucide="bell" class="icon-14"></i>
+                        <span class="badge-count">2</span>
+                    </button>
+                    <button class="btn-icon no-border" aria-label="Theme">
+                        <i data-lucide="sun" class="icon-15"></i>
+                    </button>
+                    <div class="theme-selector">
+                        <div class="color-dots">
+                            <span></span><span></span><span></span><span></span>
+                        </div>
+                        <span>Default</span>
+                        <i data-lucide="chevron-down" class="icon-13-muted"></i>
+                    </div>
+                </div>
+            </header>
+            
+            <div class="sub-header">
+                <div class="sub-header-left">
+                    <span class="muted">Shadcnblocks</span>
+                    <span class="muted">/</span>
+                    <span class="current">Dashboard</span>
+                </div>
+                <div class="sub-header-right">
+                    <div class="project-search">
+                        <i data-lucide="search" class="icon-14"></i>
+                        <span>Search projects...</span>
+                    </div>
+                    <div class="avatar-stack">
+                        <img class="avatar" src="images/avatar 1.jpg" alt=""/>
+                        <img class="avatar" src="images/avatar 2.jpg" alt=""/>
+                        <img class="avatar" src="images/avatar 3.jpg" alt=""/>
+                        <span class="more-count">+2</span>
+                    </div>
+                    <button class="btn-primary">
+                        <i data-lucide="user-plus" class="icon-13"></i>
+                        <span>Invite</span>
+                    </button>
+                    <button class="btn-primary">
+                        <i data-lucide="bell" class="icon-15"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="dashboard-header">
+                <div class="page-title-row">
+                    <h2>Dashboard</h2>
+                    <div class="sync-status">
+                        <i data-lucide="clock" class="icon-13"></i>
+                        <span>3 min ago</span>
+                        <i data-lucide="refresh-cw" class="icon-13 clickable"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="main-dashboard">
+                <div class="dashboard-head">
+                    <div class="actions-grid">
+                        <div class="action-card">
+                            <div class="action-icon-box">
+                                <i data-lucide="list-plus" class="icon-15"></i>
+                            </div>
+                            <span>Create issue</span>
+                        </div>
+                        <div class="action-card">
+                            <div class="action-icon-box">
+                                <i data-lucide="flag" class="icon-15"></i>
+                            </div>
+                            <span>Schedule milestone</span>
+                        </div>
+                        <div class="action-card">
+                            <div class="action-icon-box">
+                                <i data-lucide="calender-plus" class="icon-15"></i>
+                            </div>
+                            <span>Plan sprint</span>
+                        </div>
+                        <div class="action-card">
+                            <div class="action-icon-box">
+                                <i data-lucide="plus" class="icon-15"></i>
+                            </div>
+                            <span>Add project</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-grid">
+                        <div class="stat-card">
+                            <div class="stat-header">
+                                <span>Total Projects</span>
+                                <i data-lucide="more-horizontal" class="icon-14"></i>
+                            </div>
+                            <div class="stat-value">12</div>
+                            <div class="stat-footer">Active Projects</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-header">
+                                <span>Total Tasks</span>
+                                <i data-lucide="more-horizontal" class="icon-14"></i>
+                            </div>
+                            <div class="stat-value">108</div>
+                            <div class="stat-footer">Tasks Created</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-header">
+                                <span>In Progress</span>
+                                <i data-lucide="more-horizontal" class="icon-14"></i>
+                            </div>
+                            <div class="stat-value">12</div>
+                            <div class="stat-footer">Task</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-header">
+                                <span>Completed</span>
+                                <i data-lucide="more-horizontal" class="icon-14"></i>
+                            </div>
+                            <div class="stat-value">76</div>
+                            <div class="stat-footer">Task</div>
+                        </div>
+                    </div>
+
+                    <div class="time-based-gantt">
+                        <div class="time-based-card">
+                            <div class="time-based-header">
+                                <h3>Time-Based Issue Map</h3>
+                                <p class="muted">Weekly Gantt summary from active issues</p>
+                            </div>
+                            <div class="time-based-control" role="tablist">
+                                <button class="time-based-control-btn active">Week</button>
+                                <button class="time-based-control-btn">Month</button>
+                                <button class="time-based-control-btn">Quarterly</button>
+                            </div>
+                        </div>
+                        <div class="time-based-info">
+                            <div class="time-based-dates">
+                                <span>Apr 1</span>
+                                <span class="date-today">Today</span>
+                                <span>Apr 23</span>
+                            </div>
+                            <div class="time-based-body">
+                                <div class="body-marker"></div>
+                                <div class="time-based-row">
+                                    <div class="row-label">
+                                        <span class="issue-id">RFC 101</span>
+                                        <span class="issue-status">In Progress</span>
+                                    </div>
+                                    <div class="row-track">
+                                        <div class="track-line"></div>
+                                        <div class="gantt-pill pill-yellow" style="margin-left: 4.5%; width: 39.5%">
+                                            <div class="avatar-group">
+                                                <img class="avatar" src="images/avatar 1.jpg" alt="user 1">
+                                                <img class="avatar" src="images/avatar 2.jpg" alt="user 2">
+                                            </div>
+                                            <div class="pill-content">
+                                                <span class="pill-title">RFC-101 · Finalize issue ti...</span>
+                                                <span class="pill-meta">In Progress · Apr 2 - Apr 10</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="time-based-row">
+                                    <div class="row-label">
+                                        <span class="issue-id">RFC-102</span>
+                                        <span class="issue-status">Todo</span>
+                                    </div>
+                                    <div class="row-track">
+                                        <div class="track-line"></div>
+                                        <div class="gantt-pill pill-teal compact" style="margin-left: 13.5%; width: 17.8%;">
+                                            <span class="pill-title">RFC-102 · R...</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="time-based-row">
+                                    <div class="row-label">
+                                        <span class="issue-id">RFC-103</span>
+                                        <span class="issue-status">Review</span>
+                                    </div>
+                                    <div class="row-track">
+                                        <div class="track-line"></div>
+                                        <div class="gantt-pill pill-purple" style="margin-left: 31.2%; width: 39.5%;">
+                                            <div class="avatar-group">
+                                                <img class="avatar" src="images/avatar 1.jpg" alt="user 1">
+                                                <img class="avatar" src="images/avatar 2.jpg" alt="user 2">
+                                            </div>
+                                            <div class="pill-content">
+                                                <span class="pill-title">RFC-103 · Sync issue filte...</span>
+                                                <span class="pill-meta">Review · Apr 8 - Apr 16</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="time-based-row">
+                                    <div class="row-label">
+                                        <span class="issue-id">RFC-105</span>
+                                        <span class="issue-status">Todo</span>
+                                    </div>
+                                    <div class="row-track">
+                                        <div class="track-line"></div>
+                                        <div class="gantt-pill pill-teal" style="margin-left: 56.8%; width: 35.2%;">
+                                            <div class="avatar-group">
+                                                <img class="avatar" src="images/avatar 1.jpg" alt="user 1">
+                                                <img class="avatar" src="images/avatar 2.jpg" alt="user 2">
+                                            </div>
+                                            <div class="pill-content">
+                                                <span class="pill-title">RFC-105 · Create em...</span>
+                                                <span class="pill-meta">Todo · Apr 14 - Apr 21</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bottom-bar">
+                        <h4 class="bottom-bar-title">Current Projects</h4>
+                        <button class="btn-new-project">
+                            <span class="plus-icon">+</span>
+                            <span class="btn-text">New Project</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="sidebar-stack">
+                    <section class="section-card">
+                        <div class="card-header">
+                            <i class="activity-icon" aria-hidden="true"></i>
+                            <h2 class="card-title">Activity</h2>
+                        </div>
+
+                        <div class="activity-list">
+                            <div class="activity-item">
+                                <img class="avatar-sm" src="images/avatar 2.jpg" alt="Kiara">
+                                <div class="activity-details">
+                                    <p class="activity-action">
+                                        <span class="actor-name">Kiara</span> updated wireframes
+                                    </p>
+                                    <p class="activity-desc">Checkout flow screens moved to r...</p>
+                                    <span class="activity-time">2 hours ago</span>
+                                </div>
+                            </div>
+
+                            <div class="activity-item">
+                                <img class="avatar-sm" src="images/avatar 1.jpg" alt="Joe">
+                                <div class="activity-details">
+                                    <p class="activity-action">
+                                        <span class="actor-name">Joe</span> cleared blocker
+                                    </p>
+                                    <p class="activity-desc">Deployment checklist is ready</p>
+                                    <span class="activity-time">2 hours ago</span>
+                                </div>
+                            </div>
+
+                            <div class="activity-item">
+                                <img class="avatar-sm" src="images/avatar 3.jpg" alt="Tania">
+                                <div class="activity-details">
+                                    <p class="activity-action">
+                                        <span class="actor-name">Tania</span> commented on brand guide
+                                    </p>
+                                    <p class="activity-desc">Logo spacing needs one final pass</p>
+                                    <span class="activity-time">5 hours ago</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button class="action-btn" type="button">
+                            <h5>Open activity log</h5>
+                            <i class="icon-arrow-right arrow-icon" aria-hidden="true"></i>
+                        </button>
+                    </section>
+
+                    <section class="section-card">
+                        <div class="card-header">
+                            <h2 class="card-title">Members <span class="member-count">98</span></h2>
+                        </div>
+
+                        <div class="members-grid">
+                            <img class="avatar-md" src="images/avatar 1.jpg" alt="member 1">
+                            <img class="avatar-md" src="images/avatar 2.jpg" alt="member 2">
+                            <img class="avatar-md" src="images/avatar 3.jpg" alt="member 3">
+                            <img class="avatar-md" src="images/avatar 4.jpg" alt="member 4">
+                            <img class="avatar-md" src="images/avatar 5.jpg" alt="member 5">
+                            <img class="avatar-md" src="images/avatar 1.jpg" alt="member 6">
+
+                            <img class="avatar-md" src="images/avatar 2.jpg" alt="member 7">
+                            <img class="avatar-md" src="images/avatar 3.jpg" alt="member 8">
+                            <img class="avatar-md" src="images/avatar 4.jpg" alt="member 9">
+                            <img class="avatar-md" src="images/avatar 5.jpg" alt="member 10">
+                            <span class="more-members">+91</span>
+                        </div>
+
+                        <button class="action-btn" type="button">
+                            <h5>Manage members</h5>
+                            <i class="icon-arrow-right arrow-icon" aria-hidden="true"></i>
+                        </button>
+                    </section>
+                </div>
+            </div>
+        </main>
+    </div>
+    <Script src="https://unpkg.com/lucide@latest"></Script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
